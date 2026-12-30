@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.11, <4.0.0"
 resolution-markers = [
     "python_full_version >= '3.14'",
@@ -261,7 +261,7 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "jinja2", specifier = "~=3.1.6" },
-    { name = "pulumi", specifier = "~=3.246.0" },
+    { name = "pulumi", specifier = "~=3.284.0" },
     { name = "pulumi-github", specifier = "~=6.12.1" },
     { name = "pytest", marker = "extra == 'dev'", specifier = "~=8.4.0" },
     { name = "pytest-cov", marker = "extra == 'dev'", specifier = "~=7.0.0" },
@@ -596,7 +596,7 @@ wheels = [
 
 [[package]]
 name = "pulumi"
-version = "3.246.0"
+version = "3.284.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "debugpy" },
@@ -610,9 +610,10 @@ dependencies = [
     { name = "protobuf" },
     { name = "pyyaml" },
     { name = "semver" },
+    { name = "typing-extensions" },
 ]
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/01/28/8a9ff0fd2ef66b7ee6737a4a4f6fbdde4f9dbfca314247c0e935b258603f/pulumi-3.246.0-py3-none-any.whl", hash = "sha256:60c40be7abf67e893d39182de3108d520341390b493fb3d8ccaa974cfade590a", size = 406869, upload-time = "2026-06-11T19:52:29.098Z" },
+    { url = "https://files.pythonhosted.org/packages/eb/c4/fd4844ad25229c4436cfd4c7810717f48fc35beb73c5b3e7f41533e5743e/pulumi-3.284.0-py3-none-any.whl", hash = "sha256:9c29e366f986305eee92d8080232f49099bc0bb96265752a49af020177d910b6", size = 494058, upload-time = "2026-12-30T03:11:41.096Z" },
 ]
 
 [[package]]
